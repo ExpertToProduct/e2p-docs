@@ -1,10 +1,10 @@
 {
  "nom": "E2P Finance",
- "version": "2.8.2",
+ "version": "2.8.4",
  "date": "2026-12-02",
- "dmg": "https://github.com/ExpertToProduct/ai-finance-releases/releases/download/v2.8.2/E2P.Finance-2.8.2-arm64.dmg",
- "sha256": "bb501b0a41ffac0749c4b388186b14135a6330c1db81608cd2b95a58aea8ed23",
- "taille": 255631192,
- "notes": "Quatrième audit indépendant (1er décembre 2026) : corrections.\n\n### Chiffres justes\n- **Minoritaires sous une sous-holding** : le dividende qu'une sous-holding reçoit d'une filiale du groupe n'entre plus dans la part des minoritaires de cette sous-holding ; les titres d'une société mise en équivalence sont réduits du dividende versé à une sous-holding, plus seulement à la mère.\n\n### Données à jour\n- **Rechargement en échec** : si la reconstruction échoue, les pièces modifiées ne sont plus tenues pour lues ; elles sont reprises à la modification suivante ou par le bouton Recharger, sans relance en boucle.\n- **Un seul exercice par rapport** : pendant un rechargement après un changement d'exercice, la synthèse, les éliminations, le rapprochement et le chiffre d'affaires N-1 restent ceux du moteur qui les a calculés. La fiche d'une société suit aussi les pièces remplacées hors de l'application.",
+ "dmg": "https://github.com/ExpertToProduct/ai-finance-releases/releases/download/v2.8.4/E2P.Finance-2.8.4-arm64.dmg",
+ "sha256": "d9845a3354c07768c6f231ccd1d4f73fcb4e33af739d2c450b2af3eed98b1a57",
+ "taille": 255632355,
+ "notes": "Reprend la 2.8.3 (non publiée) et les corrections de sa revue de code.\n\n### Chiffres justes\n- **Intégration proportionnelle sous une société en intégration globale** : une société en IP détenue par une filiale en IG entre à la fraction que cette filiale détient, et les minoritaires de la filiale en ont leur part (intérêts non contrôlants). Une société en IP détenue directement par la mère ne change pas.\n- **IP sous une IP** : l'écart d'acquisition, sa dépréciation et la quote-part éliminée d'une filiale détenue par une société en IP sont pris à la quote-part de celle-ci, et la correction des paliers des minoritaires s'y applique aussi.\n- **Société détenue par une société non intégrée** : une société détenue par une société mise en équivalence ou hors périmètre n'est plus intégrée en plus ; elle est déjà reprise dans la valeur de sa détentrice (motif affiché dans le périmètre).\n- **Indice de perte de valeur** : plus de fausse alerte de dépréciation d'écart pour une filiale en IP.\n\n### Données à jour\n- **Rechargement en échec** : si la reconstruction échoue, les pages restent sur la configuration et les calculs du moteur en place, au lieu d'un mélange de l'ancien moteur et des nouvelles pièces. Une pièce déposée, un statut changé ou une saisie du wizard pendant le rechargement ne sont pas annulés et sont relus ; après un changement de groupe, rien de l'ancien groupe n'est repris. Le wizard se pré-remplit toujours avec la configuration enregistrée.",
  "page": "https://docs.experttoproduct.com/docs/03-administration/03-mises-a-jour"
 }
