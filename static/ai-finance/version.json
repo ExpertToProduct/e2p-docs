@@ -1,10 +1,10 @@
 {
  "nom": "E2P Finance",
- "version": "2.8.1",
- "date": "2026-12-01",
- "dmg": "https://github.com/ExpertToProduct/ai-finance-releases/releases/download/v2.8.1/E2P.Finance-2.8.1-arm64.dmg",
- "sha256": "f0ff4e60ca38e1a075483f4999c7a6d86730f25bf98bbabdbf95da9af189dd6f",
- "taille": 255635598,
- "notes": "Troisième audit indépendant (1er décembre 2026) : corrections.\n\n### Chiffres justes\n- **Historique des sociétés** : les autres créances, les dettes fiscales et sociales et les autres dettes des exercices passés sont lues dans la bonne colonne de la balance ; les comptes consolidés n'étaient pas touchés.\n- **Dividendes intragroupe** : un dividende reçu d'une société du périmètre est éliminé en entier (à la quote-part pour une société en intégration proportionnelle), un dividende venu d'hors du groupe ne l'est plus ; la part versée aux minoritaires apparaît dans le tableau de flux et la variation des capitaux propres. Dans la configuration, le montant saisi est celui reçu par la mère.\n\n### Sécurité\n- **Connexion** : une réinitialisation de mot de passe faite pendant une connexion empêche l'ouverture de la session ; le retrait de la protection se fait sous verrou et seulement si le compte administrateur n'a pas changé entre-temps.\n\n### Données à jour\n- **Rechargement sans mélange** : un calcul commencé avant un rechargement ne peut plus rester en mémoire après lui, deux rechargements ne se croisent plus, et une pièce remplacée pendant un rechargement déjà en cours est reprise au suivant. La fiche d'une société suit aussi les pièces remplacées hors de l'application.",
+ "version": "2.8.2",
+ "date": "2026-12-02",
+ "dmg": "https://github.com/ExpertToProduct/ai-finance-releases/releases/download/v2.8.2/E2P.Finance-2.8.2-arm64.dmg",
+ "sha256": "2dcc37449913b962cb865d334f6c00490ee197210edb43ef9f0a3e0917c1f4ea",
+ "taille": 255640784,
+ "notes": "Quatrième audit indépendant (1er décembre 2026) : corrections.\n\n### Chiffres justes\n- **Minoritaires sous une sous-holding** : le dividende qu'une sous-holding reçoit d'une filiale du groupe n'entre plus dans la part des minoritaires de cette sous-holding ; les titres d'une société mise en équivalence sont réduits du dividende versé à une sous-holding, plus seulement à la mère.\n\n### Données à jour\n- **Rechargement en échec** : si la reconstruction échoue, les pièces modifiées ne sont plus tenues pour lues ; elles sont reprises à la modification suivante ou par le bouton Recharger, sans relance en boucle.\n- **Un seul exercice par rapport** : pendant un rechargement après un changement d'exercice, la synthèse, les éliminations, le rapprochement et le chiffre d'affaires N-1 restent ceux du moteur qui les a calculés. La fiche d'une société suit aussi les pièces remplacées hors de l'application.",
  "page": "https://docs.experttoproduct.com/docs/03-administration/03-mises-a-jour"
 }
