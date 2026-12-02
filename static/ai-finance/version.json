@@ -3,8 +3,8 @@
  "version": "2.8.2",
  "date": "2026-12-02",
  "dmg": "https://github.com/ExpertToProduct/ai-finance-releases/releases/download/v2.8.2/E2P.Finance-2.8.2-arm64.dmg",
- "sha256": "2dcc37449913b962cb865d334f6c00490ee197210edb43ef9f0a3e0917c1f4ea",
- "taille": 255640784,
+ "sha256": "bb501b0a41ffac0749c4b388186b14135a6330c1db81608cd2b95a58aea8ed23",
+ "taille": 255631192,
  "notes": "Quatrième audit indépendant (1er décembre 2026) : corrections.\n\n### Chiffres justes\n- **Minoritaires sous une sous-holding** : le dividende qu'une sous-holding reçoit d'une filiale du groupe n'entre plus dans la part des minoritaires de cette sous-holding ; les titres d'une société mise en équivalence sont réduits du dividende versé à une sous-holding, plus seulement à la mère.\n\n### Données à jour\n- **Rechargement en échec** : si la reconstruction échoue, les pièces modifiées ne sont plus tenues pour lues ; elles sont reprises à la modification suivante ou par le bouton Recharger, sans relance en boucle.\n- **Un seul exercice par rapport** : pendant un rechargement après un changement d'exercice, la synthèse, les éliminations, le rapprochement et le chiffre d'affaires N-1 restent ceux du moteur qui les a calculés. La fiche d'une société suit aussi les pièces remplacées hors de l'application.",
  "page": "https://docs.experttoproduct.com/docs/03-administration/03-mises-a-jour"
 }
