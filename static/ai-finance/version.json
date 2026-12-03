@@ -1,10 +1,10 @@
 {
  "nom": "E2P Finance",
- "version": "2.8.4",
- "date": "2026-12-02",
- "dmg": "https://github.com/ExpertToProduct/ai-finance-releases/releases/download/v2.8.4/E2P.Finance-2.8.4-arm64.dmg",
- "sha256": "d9845a3354c07768c6f231ccd1d4f73fcb4e33af739d2c450b2af3eed98b1a57",
- "taille": 255632355,
- "notes": "Reprend la 2.8.3 (non publiée) et les corrections de sa revue de code.\n\n### Chiffres justes\n- **Intégration proportionnelle sous une société en intégration globale** : une société en IP détenue par une filiale en IG entre à la fraction que cette filiale détient, et les minoritaires de la filiale en ont leur part (intérêts non contrôlants). Une société en IP détenue directement par la mère ne change pas.\n- **IP sous une IP** : l'écart d'acquisition, sa dépréciation et la quote-part éliminée d'une filiale détenue par une société en IP sont pris à la quote-part de celle-ci, et la correction des paliers des minoritaires s'y applique aussi.\n- **Société détenue par une société non intégrée** : une société détenue par une société mise en équivalence ou hors périmètre n'est plus intégrée en plus ; elle est déjà reprise dans la valeur de sa détentrice (motif affiché dans le périmètre).\n- **Indice de perte de valeur** : plus de fausse alerte de dépréciation d'écart pour une filiale en IP.\n\n### Données à jour\n- **Rechargement en échec** : si la reconstruction échoue, les pages restent sur la configuration et les calculs du moteur en place, au lieu d'un mélange de l'ancien moteur et des nouvelles pièces. Une pièce déposée, un statut changé ou une saisie du wizard pendant le rechargement ne sont pas annulés et sont relus ; après un changement de groupe, rien de l'ancien groupe n'est repris. Le wizard se pré-remplit toujours avec la configuration enregistrée.",
+ "version": "2.8.5",
+ "date": "2026-12-03",
+ "dmg": "https://github.com/ExpertToProduct/ai-finance-releases/releases/download/v2.8.5/E2P.Finance-2.8.5-arm64.dmg",
+ "sha256": "9950b494a0305a5058dcfb388878426a4c983dc48e740b19302c2d30496a52de",
+ "taille": 255645265,
+ "notes": "Cinquième audit indépendant (2 décembre 2026) : corrections.\n\n### Chiffres justes\n- **Dividendes intragroupe** : plusieurs comptes 761 entre les mêmes sociétés s'additionnent au lieu de se remplacer ; une société mise en équivalence peut verser un dividende éliminé ; un verrou de convention ne vaut que pour les exercices qu'il couvre.\n- **Dépréciation de l'écart d'acquisition** : l'alerte propose le complément de l'exercice et le cumul à saisir, compte tenu de la dépréciation déjà passée.\n- **Liasses** : un montant compris entre 1 900 et 2 099 € écrit avec son séparateur de milliers (« 2 048 ») n'est plus pris pour une année et écarté ; écrit sans séparateur, il reste ambigu avec une année.\n- **Balances** : la colonne « Solde » et la colonne « Sens » sont lues ; un montant texte à plus de deux décimales est refusé au lieu d'être mal lu.\n- **FEC (noyau E2P-CORE 0.12.0)** : la balance âgée garde les écritures lettrées en partie avant et en partie après la clôture ; les cessions d'immobilisations ne comptent plus les sorties de biens entièrement amortis.",
  "page": "https://docs.experttoproduct.com/docs/03-administration/03-mises-a-jour"
 }
