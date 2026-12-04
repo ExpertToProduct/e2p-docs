@@ -55,7 +55,7 @@ L'interface est composée d'une **barre latérale gauche** (navigation, sélecte
 
 ## Apparence
 
-L'interface est sombre. **Paramètres > Apparence** permet d'activer un fond texturé et d'en régler l'intensité, ou de revenir au fond plat. Ce réglage est propre au poste.
+L'interface suit la charte commune de la gamme E2P. **Paramètres > Apparence** propose six thèmes : Clair, Système (suit le réglage de macOS ou de Windows), Sombre, Studio clair, Studio et Nuit. On peut aussi y activer un fond texturé et en régler l'intensité, ou revenir au fond plat. Ces réglages sont propres au poste.
 
 ## Mode réel et mode démonstration
 
