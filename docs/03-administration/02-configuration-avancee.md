@@ -7,7 +7,7 @@ title: Paramètres et configuration avancée
 
 ## Apparence
 
-**Paramètres > Apparence** : fond texturé activable, curseur d'intensité, retour aux valeurs par défaut. Le réglage est mémorisé sur le poste, pas dans les données du groupe.
+**Paramètres > Apparence** : choix du thème (Clair, Système, Sombre, Studio clair, Studio, Nuit), fond texturé activable, curseur d'intensité, retour aux valeurs par défaut. Le réglage est mémorisé sur le poste, pas dans les données du groupe. Le rapport PDF et le classeur Excel restent dans la charte claire, quel que soit le thème.
 
 ## Configuration du groupe
 
